@@ -1,0 +1,197 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================================
+   GLOBAL
+========================================= */
+
+html,
+body,
+#root {
+
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+
+  font-family:
+    Inter,
+    system-ui,
+    sans-serif;
+
+  background:
+    #F5F1EB;
+
+}
+
+/* =========================================
+   BODY
+========================================= */
+
+body {
+
+  background:
+    linear-gradient(
+      135deg,
+      #F5F1EB 0%,
+      #EFE7DD 100%
+    );
+
+  color:
+    #3E2C23;
+
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+
+  width: 10px;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+  background:
+    #C5A78A;
+
+  border-radius:
+    999px;
+
+}
+
+/* =========================================
+   GLASS CARD
+========================================= */
+
+.glass-card {
+
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.82
+    );
+
+  backdrop-filter:
+    blur(12px);
+
+  border:
+    1px solid
+    #E7DED4;
+
+  border-radius:
+    28px;
+
+  box-shadow:
+    0 12px 30px
+    rgba(0,0,0,0.06);
+
+}
+
+/* =========================================
+   INPUT
+========================================= */
+
+.mocha-input {
+
+  width:
+    100%;
+
+  border:
+    1px solid
+    #E3D9CE;
+
+  border-radius:
+    18px;
+
+  background:
+    #FCFAF7;
+
+  padding:
+    14px 16px;
+
+  font-size:
+    14px;
+
+  color:
+    #3E2C23;
+
+  outline:
+    none;
+
+  transition:
+    0.25s;
+
+}
+
+.mocha-input:focus {
+
+  border-color:
+    #8B5E3C;
+
+  box-shadow:
+    0 0 0 4px
+    rgba(
+      139,
+      94,
+      60,
+      0.12
+    );
+
+}
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.mocha-btn {
+
+  background:
+    linear-gradient(
+      135deg,
+      #8B5E3C 0%,
+      #6F4A2D 100%
+    );
+
+  color:
+    white;
+
+  border:
+    none;
+
+  border-radius:
+    18px;
+
+  padding:
+    14px 22px;
+
+  font-weight:
+    700;
+
+  cursor:
+    pointer;
+
+  transition:
+    0.3s;
+
+}
+
+.mocha-btn:hover {
+
+  transform:
+    translateY(-2px);
+
+  box-shadow:
+    0 12px 25px
+    rgba(
+      111,
+      74,
+      45,
+      0.25
+    );
+
+}
