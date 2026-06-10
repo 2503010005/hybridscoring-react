@@ -1,0 +1,25 @@
+{
+  "1": {
+    "landasan_teori_memori": 85.0,
+    "analisis_kompleksitas": 80.0,
+    "kesimpulan_perbandingan": 80.0
+  },
+  "2": {
+    "kondisi_keunggulan": 90.0,
+    "alasan_teoritis_pointer": 80.0
+  },
+  "3": {
+    "anatomi_node": 85.0,
+    "dampak_overhead_memori": 75.0,
+    "fleksibilitas_traversal": 80.0
+  },
+  "4": {
+    "perbedaan_teoritis_cincin": 90.0,
+    "kesesuaian_use_case": 85.0
+  },
+  "5": {
+    "over_allocation": 80.0,
+    "proses_penyalinan": 80.0,
+    "manajemen_memori_lama": 75.0
+  }
+}

@@ -1,25 +1,10 @@
-export default function Card({
+import React from 'react';
 
-  children,
-  className=""
-
-}) {
-
+export const Card = ({ children, className = "" }) => {
   return (
-
-    <div className={`
-      bg-white
-      rounded-xl
-      border
-      border-gray-200
-      shadow-sm
-      ${className}
-    `}>
-
+    // Memakai class .glass-card bawaan mocha.css Anda
+    <div className={`glass-card p-6 ${className}`}>
       {children}
-
     </div>
-
   );
-
-}
+};

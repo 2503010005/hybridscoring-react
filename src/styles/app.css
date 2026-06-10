@@ -1,0 +1,93 @@
+/* =========================================
+   ADDITIONAL FIELD LAYOUT & MODAL (MOCHA)
+========================================= */
+
+/* Wadah penyeimbang select dropdown dan tombol rubrik di sebelah kanan */
+.mocha-row-right-container {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+}
+
+/* Modifikasi khusus dropdown select agar sesuai tema input */
+.mocha-select {
+  flex: 0.3;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233E2C23' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 16px;
+  padding-right: 40px !important;
+}
+
+/* Tombol info rubrik di sebelah kanan select */
+.mocha-btn-info {
+  flex: 0.7;
+  background: linear-gradient(135deg, #C5A78A 0%, #A88B6E 100%);
+  color: white;
+  border: none;
+  border-radius: 18px;
+  padding: 14px 22px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.mocha-btn-info:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(168, 139, 110, 0.25);
+}
+
+/* Overlay Transparan di Belakang Jendela Popup */
+.mocha-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(62, 44, 35, 0.4);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Jendela Utama Popup Rubrik */
+.mocha-modal-box {
+  background: #FCFAF7;
+  border: 1px solid #E7DED4;
+  border-radius: 28px;
+  width: 550px;
+  max-width: 92%;
+  padding: 28px;
+  box-shadow: 0 20px 50px rgba(62, 44, 35, 0.15);
+}
+
+/* Custom Desain Slider Range Semirip Tema Kayu */
+.mocha-slider {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: #EFE7DD;
+  outline: none;
+}
+
+.mocha-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #8B5E3C;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.mocha-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}

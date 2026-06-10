@@ -1,34 +1,16 @@
-export default function AssessmentWorkspace() {
+import React from 'react';
+import { CourseContextCard } from './CourseContextCard';
+import { QuestionCard } from './QuestionCard';
+import { ReferenceCard } from './ReferenceCard';
+import { StudentAnswerCard } from './StudentAnswerCard';
 
+export const AssessmentWorkspace = () => {
   return (
-
-    <div className="
-      flex-1
-    ">
-
-      <div>
-
-        <h2 className="
-          text-xl
-          font-bold
-          text-gray-900
-        ">
-          Assessment Workspace
-        </h2>
-
-        <p className="
-          text-gray-500
-          mt-1
-        ">
-          Provide context,
-          review answers,
-          and validate AI.
-        </p>
-
-      </div>
-
+    <div className="flex flex-col gap-5 h-full">
+      <CourseContextCard />
+      <QuestionCard />
+      <ReferenceCard />
+      <StudentAnswerCard />
     </div>
-
   );
-
-}
+};
